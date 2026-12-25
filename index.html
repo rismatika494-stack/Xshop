@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>XShop - Belanja Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>X<span>Shop</span></h1>
+        <button class="cart-button" onclick="bukaKeranjang()">
+            🛒 <span id="jumlah-keranjang">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Temukan kebutuhanmu</h2>
+            <p>Belanja mudah, cepat, dan praktis.</p>
+            <input
+                type="search"
+                id="pencarian"
+                placeholder="Cari produk..."
+                oninput="cariProduk()"
+            >
+        </section>
+
+        <section class="banner">
+            <div>
+                <p>SELAMAT DATANG DI XSHOP</p>
+                <h2>Belanja Lebih Mudah!</h2>
+                <span>Temukan produk favoritmu.</span>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="section-heading">
+                <h2>Produk Pilihan</h2>
+                <span>Semua produk</span>
+            </div>
+
+            <div class="product-list" id="daftar-produk">
+            </div>
+        </section>
+    </main>
+
+<section id="halaman-profil">
+
+    <div class="profil-page-header">
+        <h2>Profil Saya</h2>
+    </div>
+
+    <div class="profil-page-card profil-identitas-card">
+    <div class="profil-identitas">
+        <div class="profil-avatar">👤</div>
+
+        <div class="profil-info">
+            <h3 id="nama-tampilan-profil">Pengguna XShop</h3>
+            <p>Member XShop</p>
+        </div>
+
+        <span class="profil-arrow">›</span>
+    </div>
+    </div>
+
+    <div class="profil-page-card profil-form-card">
+    <div class="profil-form-heading">
+    <h3>Informasi Akun</h3>
+    <p>Kelola informasi profil kamu</p>
+</div>
+
+<div class="profil-nama-tersimpan">
+    <span>Nama Pengguna</span>
+    <strong id="nama-akun-atas">Pengguna XShop</strong>
+</div>
+
+    <div class="profil-input-group">
+        <label for="nama-profil">Nama Pengguna</label>
+        <input
+            type="text"
+            id="nama-profil"
+            placeholder="Masukkan nama kamu"
+            maxlength="30"
+        >
+    </div>
+
+    <button
+        class="profil-btn-simpan"
+        onclick="simpanProfil()">
+        Simpan Perubahan
+    </button>
+
+    <p id="hasil-profil"></p>
+    </div>
+
+    <div class="profil-page-card">
+    <h3>Akun Saya</h3>
+
+    <button class="profil-menu-item" onclick="bukaRiwayat()">
+        <span class="menu-icon">📦</span>
+        <span class="menu-text">Riwayat Pesanan</span>
+        <span class="menu-arrow">›</span>
+    </button>
+
+    <button class="profil-menu-item" onclick="bukaFavorit()">
+        <span class="menu-icon">♡</span>
+        <span class="menu-text">Produk Favorit</span>
+        <span class="menu-arrow">›</span>
+    </button>
+      <button class="profil-menu-item" onclick="bukaFormProduk()">
+    <span class="menu-icon">＋</span>
+    <span class="menu-text">Tambah Produk</span>
+    <span class="menu-arrow">›</span>
+      </button>
+    </div>
+
+    <p class="profil-footer">XShop - Belanja Lebih Mudah</p>
+
+</section>
+
+<nav class="bottom-nav">
+    <a href="#" onclick="bukaBeranda(); return false;">
+    ⌂<span>Beranda</span>
+    </a>
+
+    <a href="#" onclick="bukaKeranjang(); return false;">
+        🛒<span>Keranjang</span>
+    </a>
+
+    <a href="#" onclick="bukaFavorit(); return false;">
+        ♡<span>Favorit</span>
+    </a>
+
+    <a href="#" onclick="bukaProfil(); return false;">
+        ♙<span>Profil</span>
+    </a>
+</nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
